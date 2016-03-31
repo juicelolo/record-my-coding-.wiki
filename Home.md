@@ -1,2 +1,3 @@
-Welcome to the record-my-coding- wiki!
-记录生活
+Welcome to the record-my-coding!
+2016.03.31
+今天开始记录自己和程序的事情，制定目标，我知道现在去参加大公司的实习准备笔试已经比较晚，开始去计划，奋斗吧。决定生活在深圳，就要拿出勇气还有智慧，在这里留下奋斗的梦想！加油！
